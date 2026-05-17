@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="heading">
+    <div>
+        <h3>My tasks</h3>
+        <p>Wednesday, May 13, 2026</p>
+    </div>
+</section>
+
+<section class="section_box">
+    <div class="first-box">
+        <h3>4</h3>
+        <p>total</p>
+    </div>
+
+    <div class="second-box">
+        <h3>1</h3>
+        <p>completed</p>
+    </div>
+
+    <div class="third-box">
+        <h3>3</h3>
+        <p>remaining</p>
+    </div>
+</section>
+
+<section class="task-box">
+    <div class="title-box">
+        <input type="text" placeholder="Task title...">
+    </div>
+
+    <div class="description-box">
+        <textarea placeholder="Add a description (optional)..."></textarea>
+    </div>
+
+    <div class="selector_div">
+        <div class="select">
+            <select id="selctor">
+                <option value="personal">Personal</option>
+                <option value="work">Work</option>
+                <option value="urgent">Urgent</option>
+                <option value="health">Health</option>
+            </select>
+        </div>
+
+        <div class="task_add">
+            <button class="btn">Add Task</button>
+        </div>
+    </div>
+</section>
+
+<section class="circles">
+    <div class="circle_all"><p>All</p></div>
+    <div class="circle_active"><p>Active</p></div>
+    <div class="circle_completed"><p>Completed</p></div>
+</section>
+
+<section class="boxes">
+
+    <div class="review">
+        <h3>◯ Review project proposal</h3>
+        <p>Go through the Q3 proposal deck and leave <br> comments before the team meeting.</p>
+        <hr>
+        <div class="options">
+            <div class="options_boxes">work</div>
+            <div class="text1">May 11, 2026 8:58AM</div>
+        </div>
+    </div>
+
+    <div class="buy">
+        <h3>◯ Buy groceries</h3>
+        <p>Milk, eggs, bread, coffee, and fresh vegetables for the week.</p>
+        <hr>
+        <div class="options">
+            <div class="options_boxes2">personal</div>
+            <div class="text2">May 13, 2026 3:58AM</div>
+        </div>
+    </div>
+
+    <div class="submit">
+        <h3>◯ Submit quarterly report</h3>
+        <p>Finalize the numbers and send to management by end of day.</p>
+        <hr>
+        <div class="options">
+            <div class="options_boxes3">urgent</div>
+            <div class="text3">May 13, 2026 7:58AM</div>
+        </div>
+    </div>
+
+    <div class="morning">
+        <h3>◯ Morning run</h3>
+        <p>5km around the park. Aim to beat last week's time</p>
+        <hr>
+        <div class="options">
+            <div class="options_boxes4">health</div>
+            <div class="text4">May 12, 2026 8:58AM</div>
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>
